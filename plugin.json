@@ -1,0 +1,17 @@
+{
+  "name": "pmg-marketplace-cold-start-liquidity",
+  "displayName": "Solving Two-Sided Marketplace Cold-Start and Liquidity Challenges (Giải bài toán khởi động lạnh (Cold-Start) và thanh khoản sàn giao dịch hai chiều)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/pmg-marketplace-cold-start-liquidity",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Solving Two-Sided Marketplace Cold-Start and Liquidity Challenges | Giải bài toán khởi động lạnh (Cold-Start) và thanh khoản sàn giao dịch hai chiều - Thiết kế chiến lược ra mắt tập",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply pmg-marketplace-cold-start-liquidity (Giải bài toán khởi động lạnh (Cold-Start) và thanh khoản sàn giao dịch hai chiều) to my current task",
+    "Validate inputs and checklist for pmg-marketplace-cold-start-liquidity"
+  ]
+}
